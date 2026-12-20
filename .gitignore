@@ -1,0 +1,11 @@
+examples/**/samples/
+examples/02-crypto/xor_locker
+examples/02-crypto/seed_locker
+*.dSYM/
+*.locked
+.DS_Store
+
+# never commit real malware
+*.exe
+*.dll
+*.zip
