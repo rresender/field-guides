@@ -9,3 +9,6 @@ examples/02-crypto/seed_locker
 *.exe
 *.dll
 *.zip
+examples/07-cross-arch/*.o
+examples/07-cross-arch/native_ref
+.venv/

@@ -14,7 +14,7 @@ reproduced, and every example is built from scratch so you can run it yourself.
 | 04 | Windows timelines: what each artifact proves | planned |
 | 05 | Memory forensics, from process to artifact | planned |
 | 06 | Linux, rootkits and supply chain | planned |
-| 07 | Analyzing x86 and ARM binaries on Apple Silicon | planned |
+| 07 | [Reversing x86 and ARM binaries on an Apple Silicon Mac](guides/07-cross-arch-on-apple-silicon.md) | draft |
 
 ## Format
 
